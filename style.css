@@ -1,0 +1,89 @@
+/* Dusty Rose Theme */
+:root {
+  --bg-color: #fef9f7;
+  --text-color: #3d2e39;
+  --accent-color: #c87f88;
+  --muted-color: #8b7d7f;
+  --card-bg: #ffffff;
+  --border-color: #f0e6e8;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-top: 20px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-color);
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.lang-switch {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.lang-switch a {
+  margin: 0 5px;
+  color: var(--muted-color);
+}
+
+.lang-switch a.active {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* Markdown Content Styles */
+h2 { margin-top: 30px; font-size: 1.5rem; }
+h3 { margin-top: 20px; font-size: 1.2rem; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+hr { border: 0; border-top: 1px solid var(--border-color); margin: 30px 0; }
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: var(--muted-color);
+  font-size: 0.8rem;
+}
